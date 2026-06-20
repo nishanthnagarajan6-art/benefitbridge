@@ -1,0 +1,14 @@
+{
+  "eitc_filing": "filing_status",
+  "eitc_income": "annual_income",
+  "eitc_children": "children_under_19",
+  "eitc_earned": "has_earned_income",
+  "eitc_ssn": "valid_ssn",
+  "eitc_state": "state",
+  "applicant_name": "",
+  "applicant_address": "",
+  "applicant_ssn": "",
+  "applicant_phone": "",
+  "applicant_signature": "",
+  "applicant_date": ""
+}

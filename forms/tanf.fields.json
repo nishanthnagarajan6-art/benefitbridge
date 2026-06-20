@@ -1,0 +1,15 @@
+{
+  "tanf_household_size": "household_size",
+  "tanf_income": "monthly_income",
+  "tanf_state": "state",
+  "tanf_children": "children_under_19",
+  "tanf_pregnant": "pregnant",
+  "tanf_assets": "assets",
+  "tanf_citizen": "citizen",
+  "applicant_name": "",
+  "applicant_address": "",
+  "applicant_ssn": "",
+  "applicant_phone": "",
+  "applicant_signature": "",
+  "applicant_date": ""
+}

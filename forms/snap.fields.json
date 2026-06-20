@@ -1,0 +1,16 @@
+{
+  "snap_household_size": "household_size",
+  "snap_income": "monthly_income",
+  "snap_state": "state",
+  "snap_children": "children_under_19",
+  "snap_senior_disabled": "senior_or_disabled",
+  "snap_housing": "high_housing_costs",
+  "snap_depcare": "pays_dependent_care",
+  "snap_citizen": "citizen",
+  "applicant_name": "",
+  "applicant_address": "",
+  "applicant_ssn": "",
+  "applicant_phone": "",
+  "applicant_signature": "",
+  "applicant_date": ""
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BenefitBridge — find every benefit you qualify for</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <header>
+    <h1>BenefitBridge</h1>
+    <p class="tagline">
+      Answer a few simple questions once. See every assistance program you likely
+      qualify for — and get your applications filled in and ready to review.
+    </p>
+  </header>
+
+  <!-- Standing human-in-the-loop disclaimer. -->
+  <div class="disclaimer" role="note">
+    <strong>This tool helps you find and prepare benefits. It does not decide if you
+    qualify, and it never submits anything for you.</strong>
+    The agency makes the final decision. You review and confirm everything first.
+  </div>
+
+  <main>
+    <!-- ============ INTAKE STEPPER ============ -->
+    <section id="intake" class="card">
+      <div class="progress"><div id="progress-bar" class="progress-bar"></div></div>
+      <p id="step-counter" class="step-counter"></p>
+
+      <form id="stepper-form">
+        <!-- Steps are injected by app.js into here -->
+        <div id="step-container"></div>
+
+        <div class="step-nav">
+          <button type="button" id="back-btn" class="secondary" hidden>Back</button>
+          <button type="button" id="next-btn">Next</button>
+          <button type="button" id="submit-btn" hidden>See my benefits</button>
+        </div>
+      </form>
+    </section>
+
+    <div id="status" class="status" hidden></div>
+
+    <!-- ============ RESULTS / DISCOVERY ============ -->
+    <section id="results" class="results" hidden>
+      <h2 id="results-intro">Here is what you may qualify for</h2>
+      <p class="results-sub">
+        Tap a program to see why, what it's worth, and the documents to gather.
+      </p>
+      <ul id="program-list" class="program-list"></ul>
+
+      <div class="results-actions">
+        <button type="button" id="restart-btn" class="secondary">Start over</button>
+      </div>
+    </section>
+
+    <!-- ============ REVIEW & CONFIRM ============ -->
+    <section id="review" class="card review" hidden>
+      <h2>Review &amp; confirm</h2>
+      <p class="review-sub" id="review-program-name"></p>
+
+      <h3>Documents you'll need</h3>
+      <ul id="review-documents" class="checklist"></ul>
+
+      <div class="review-form-note" role="note">
+        Your application is filled in from your answers. Your name, Social Security
+        number, and signature are left blank for you to complete — nothing is sent
+        automatically.
+      </div>
+
+      <div class="review-actions">
+        <button type="button" id="download-btn">Download my filled application (PDF)</button>
+        <button type="button" id="confirm-btn" class="confirm">I've reviewed it — mark ready to submit</button>
+      </div>
+      <p id="confirm-note" class="confirm-note" hidden>
+        ✓ Marked ready. Complete the blank fields, attach your documents, and submit
+        it to your state agency.
+      </p>
+
+      <div class="review-actions">
+        <button type="button" id="back-to-results" class="secondary">Back to results</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p id="criteria-note" class="criteria-note"></p>
+  </footer>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "med_household_size": "household_size",
+  "med_income": "annual_income",
+  "med_state": "state",
+  "med_children": "children_under_19",
+  "med_pregnant": "pregnant",
+  "med_senior_disabled": "senior_or_disabled",
+  "med_citizen": "citizen",
+  "applicant_name": "",
+  "applicant_address": "",
+  "applicant_ssn": "",
+  "applicant_phone": "",
+  "applicant_signature": "",
+  "applicant_date": ""
+}
